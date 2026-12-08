@@ -4,7 +4,6 @@ A free, open-source tool that sets your iPhone's GPS location from your Mac. Pic
 
 It's built for privacy, so people who feel unsafe sharing their real location have a choice. It's a free alternative to paid location changers, and it uses the open-source [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) library.
 
-> **If you're worried about being stalked or tracked,** please also read [Staying safe](#staying-safe) below. A fake location can be noticed, and sometimes that makes things more dangerous.
 
 ---
 
